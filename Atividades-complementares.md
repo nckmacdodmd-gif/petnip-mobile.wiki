@@ -48,6 +48,9 @@ II. Estrutura de arquivos:
 
 https://docs.google.com/document/d/1t9h8vkXmJ45Em6j6--vSZztHy-mY5B8K/edit?usp=sharing&ouid=113947725193549347672&rtpof=true&sd=true
 
+## 📝 Aula 2 - Skeleton Screens
+
+
 
 
 
