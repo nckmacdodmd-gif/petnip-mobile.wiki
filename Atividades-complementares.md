@@ -48,9 +48,23 @@ II. Estrutura de arquivos:
 
 https://docs.google.com/document/d/1t9h8vkXmJ45Em6j6--vSZztHy-mY5B8K/edit?usp=sharing&ouid=113947725193549347672&rtpof=true&sd=true
 
+
 ## 📝 Aula 2 - Skeleton Screens
 
+I. Prompt:
 
+"Atualize o projeto PWA do Petnip implementando o Requisito 2 — Skeleton Screens (Telas Esqueleto) de forma acumulativa com o layout já criado (Zona do Polegar).
+ Objetivo da Implementação:
+- Substituir qualquer carregador/spinner genérico por Skeleton Screens pulsantes (efeito shimmer) durante o carregamento dos cards de pets.
+- Os skeletons devem replicar exatamente a estrutura visual do card do Petnip: placeholder da imagem do animal, linhas simulando o nome, badges de características e botões de ação.
+- Simular uma requisição assíncrona (via setTimeout de 1.5s a 2s no JavaScript) para demonstrar a transição suave do estado de Skeleton para o conteúdo real do feed.
+ Arquivos a atualizar:
+1. style.css: Adicionar as classes de skeleton e a animação de pulso/shimmer compatível com a paleta de cores da marca (#F5EDE1 de fundo, tons suaves para a pulsação).
+2. index.html: Incluir a estrutura inicial dos cards de skeleton dentro do container do feed.
+3. app.js: Inserir a lógica que carrega os skeletons ao abrir o app e faz a troca suave para os dados reais dos pets após a simulação assíncrona.
+Por favor, forneça o código atualizado desses arquivos com foco na implementação do Skeleton Screen."
 
+II. Estrutura de arquivos:
 
+https://docs.google.com/document/d/1FM5HdNiDKo0j4MLbDR7hSvFl3nNnsnSI/edit?usp=sharing&ouid=113947725193549347672&rtpof=true&sd=true
 
