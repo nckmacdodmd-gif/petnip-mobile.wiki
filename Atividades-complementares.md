@@ -69,14 +69,7 @@ II. Estrutura de arquivos:
 https://docs.google.com/document/d/1FM5HdNiDKo0j4MLbDR7hSvFl3nNnsnSI/edit?usp=sharing&ouid=113947725193549347672&rtpof=true&sd=true
 
 
-## 📝 Aula 3 - Gestos de Navegação
-
-I. Prompt:
-
-II. Estrutura de arquivos:
-
-
-## 📝 Aula 4 - Micro interações progressivas
+## 📝 Aula 3 e 4 - Gestos de Navegação / Micro interações progressivas
 
 I. Prompt:
 
