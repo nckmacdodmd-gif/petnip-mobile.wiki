@@ -73,4 +73,26 @@ https://docs.google.com/document/d/1FM5HdNiDKo0j4MLbDR7hSvFl3nNnsnSI/edit?usp=sh
 
 I. Prompt:
 
+"Atualize o projeto PWA do Petnip implementando Gestos de Navegação (Gestures), dando continuidade à estrutura existente (Zona do Polegar e Skeleton Screens).
+
+Contexto e Adaptação para o Petnip:
+- Adicione uma seção de lista de cuidados/tarefas do pet (ex: "Tomar vacina", "Comprar ração", "Passeio", "Dar vermífugo") ou lista de pets salvos/favoritos para adoção.
+- Cada item da lista deve conter um botão de lixeira sempre visível.
+- Ao clicar no ícone de lixeira, em vez de excluir direto ou abrir um alerta comum, deve abrir/revelar um componente de confirmação com gesto tátil: uma barra de "Swipe to Delete" (arraste para confirmar exclusão).
+- O usuário precisa deslizar o indicador da esquerda para a direita até o fim do trilho para confirmar a remoção definitiva do item.
+
+Requisitos Técnicos da Interação:
+- Manipulação nativa de eventos de toque em JavaScript puro (`touchstart`, `touchmove`, `touchend`, e compatível com eventos de mouse para teste no desktop: `mousedown`, `mousemove`, `mouseup`).
+- Feedback visual suave durante o arraste (a barra preenche conforme desliza e volta para a posição inicial caso o usuário solte antes de atingir o final).
+- Transição animada e remoção fluida do item da lista após a confirmação.
+
+Arquivos a Atualizar:
+1. `index.html`: Inserir o container da lista de tarefas/cuidados e o modal ou gaveta do slider de "Swipe to Confirm".
+2. `style.css`: Estilizar a lista e o componente de slider de confirmação seguindo a paleta oficial (#00995E verde, #FD5A46 coral para a ação destrutiva/lixeira, #F5EDE1 de fundo, tipografia Poppins e Nunito), com área de toque mínima de 48px.
+3. `app.js`: Implementar a lógica dos eventos de touch/arraste do swipe, cálculo de distância/porcentagem arrastada e exclusão do item.
+
+Forneça os trechos de código exatos para adicionar aos arquivos existentes do projeto."
+
 II. Estrutura de arquivos:
+
+https://docs.google.com/document/d/1QA6EigwsbZYYps6CQp1JAMxA1hf2EZKh/edit?usp=drive_link&ouid=113947725193549347672&rtpof=true&sd=true
