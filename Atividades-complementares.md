@@ -69,7 +69,7 @@ II. Estrutura de arquivos:
 https://docs.google.com/document/d/1FM5HdNiDKo0j4MLbDR7hSvFl3nNnsnSI/edit?usp=sharing&ouid=113947725193549347672&rtpof=true&sd=true
 
 
-## 📝 Aula 3 e 4 - Gestos de Navegação / Micro interações progressivas
+## 📝 Aula 3 - Gestos de Navegação
 
 I. Prompt:
 
@@ -96,3 +96,37 @@ Forneça os trechos de código exatos para adicionar aos arquivos existentes do 
 II. Estrutura de arquivos:
 
 https://docs.google.com/document/d/1QA6EigwsbZYYps6CQp1JAMxA1hf2EZKh/edit?usp=drive_link&ouid=113947725193549347672&rtpof=true&sd=true
+
+## 📝 Aula 4 - Micro interações progressivas
+
+I. Prompt:
+
+"Atualize o projeto PWA do Petnip implementando Microinterações Progressivas, dando continuidade ao desenvolvimento do app mobile.
+
+Contexto e Adaptação para o Petnip:
+- Adicione uma microinteração de alta fidelidade para confirmação de uma ação-chave do app (exemplo: botão "Quero Adotar" / "Candidatar-se à Adoção" ou no formulário do botão FAB "Divulgar Pet").
+- Ao clicar no botão, o app não deve apenas trocar de tela friamente: deve disparar um estado de carregamento progressivo e, em seguida, uma microanimação comemorativa de confirmação e sucesso.
+
+Requisitos Técnicos da Animação:
+- Utilize a biblioteca de animação Lottie (via CDN `@lottiefiles/lottie-player` ou `lottie-web`) integrada com JavaScript puro.
+- A animação de sucesso deve ser contextual ao universo pet/adoção (por exemplo: patinha saltando, coração pulsante ou check comemorativo com confetes nas cores da marca).
+- Adicione microinterações táteis nos botões com CSS/JS puro (efeito de compressão suave `active: scale(0.96)`, feedback de ripple ou elevação suave).
+- Ação completa:
+  1. Clique no botão de confirmação;
+  2. Estado intermediário com microinteração de progresso/carregamento;
+  3. Exibição fluida da animação Lottie de sucesso acompanhada de mensagem amigável (ex: "Solicitação enviada com amor!");
+  4. Retorno suave ao feed ou fechamento automático após 2 segundos.
+
+Identidade Visual a Manter:
+- Cores: #00995E (Verde Petnip), #FD5A46 (Coral de destaque), #F5EDE1 (Fundo Creme) e acentos em #FB7DA8 (Rosa) ou #FFC567 (Amarelo).
+- Tipografia: Nunito (títulos e feedbacks) e Poppins (textos).
+- Ergonomia: Manter o botão de confirmação dentro da Zona do Polegar (metade inferior da tela) com área de toque mínima de 48px.
+
+ Arquivos a Atualizar:
+1. `index.html`: Inserir o script CDN do player Lottie e o modal/área de feedback da microinteração.
+2. `style.css`: Estilizar o botão com as microinterações de clique e o container da animação Lottie.
+3. `app.js`: Implementar o listener de clique, o disparo da animação via JavaScript e o callback de finalização.
+
+Forneça os códigos atualizados prontos para integração no projeto Petnip."
+
+II. Estrutura de arquivos:
