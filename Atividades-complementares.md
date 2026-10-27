@@ -138,16 +138,16 @@ https://docs.google.com/document/d/1478-JnPqy9fU7Q0mXG2vqWr6hdoxY_HO/edit?usp=sh
 I. Prompt:
 
 "Atualize o projeto PWA do Petnip implementando a atividade A5 — Login pelo Firebase e Hierarquia Tipográfica, mantendo a continuidade do que já foi construído (Zona do Polegar, Skeleton Screens, Gestures e Microinterações).
-### 1. Contexto e Objetivo no Petnip:
+1. Contexto e Objetivo no Petnip:
 - Criar um fluxo de autenticação para o usuário acessar recursos restritos: favoritar pets, cadastrar um animal para adoção (FAB) ou gerenciar o perfil do tutor.
 - Implementar autenticação via Firebase Auth (com foco em Login Social do Google e opção de e-mail/senha).
 - Estruturar uma tela/modal de login intuitiva, sem fricção, que preserve a sessão do usuário logado e exiba seus dados (foto de perfil, nome e e-mail) na aba "Perfil".
-### 2. Requisito — Hierarquia Tipográfica Escalonável (Design System Petnip):
+2. Requisito — Hierarquia Tipográfica Escalonável (Design System Petnip):
 - Título principal (H1 / Destaque de Boas-Vindas): Fonte "Nunito" Black (peso 900), 24px a 28px, com contraste forte.
 - Subtítulos e Labels de Formulário: Fonte "Poppins" Semi-Bold (peso 600), 14px a 16px.
 - Corpo de texto, inputs e placeholders: Fonte "Poppins" Regular (peso 400), 14px a 16px para garantir legibilidade perfeita sem zoom automático em dispositivos móveis.
 - Textos de rodapé, termos ou links secundários: Fonte "Poppins" Regular, 12px a 13px em tom atenuado (#64748B).
-### 3. Requisito — Autenticação Firebase (Mobile-First):
+3. Requisito — Autenticação Firebase (Mobile-First):
 - Utilizar Firebase SDK (versão modular/compatível via CDN em JavaScript puro).
 - Implementar botão destacado de "Entrar com o Google" (One-Tap / Popup Auth) com design seguindo a paleta Petnip (#00995E verde, #F5EDE1 off-white, detalhes em #FFC567 e #FD5A46).
 - Implementar listener de estado de autenticação (`onAuthStateChanged`):
@@ -155,7 +155,7 @@ I. Prompt:
   - Se deslogado: Permite visualizar o feed público, mas solicita login ao tentar curtir/cadastrar pet.
   - Opção de "Logout / Sair da Conta" clara e acessível no perfil.
 - Manter botões e inputs dentro da Zona do Polegar (metade inferior da tela) com áreas de toque mínimas de 48x48px.
-### 4. Arquivos a Atualizar:
+4. Arquivos a Atualizar:
 1. `index.html`: Inserir os scripts do Firebase Auth via CDN, a tela/modal de login com a devida hierarquia de títulos/textos (Nunito e Poppins) e a seção de perfil autenticado.
 2. `style.css`: Estilização da tela de login, campos de entrada, botão social do Google e regras de hierarquia tipográfica com as variáveis da marca.
 3. `app.js`: Configuração do objeto `firebaseConfig` (com placeholders para as chaves), funções de `signInWithPopup`, `signOut`, monitoramento do estado de login e controle de exibição das telas.
