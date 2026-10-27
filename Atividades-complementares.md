@@ -133,7 +133,7 @@ II. Estrutura de arquivos:
 
 https://docs.google.com/document/d/1478-JnPqy9fU7Q0mXG2vqWr6hdoxY_HO/edit?usp=sharing&ouid=113947725193549347672&rtpof=true&sd=true
 
-## 📝 Aula 5 - Login
+## 📝 Aula 5 - Login pelo Firebase e Hierarquia Tipográfica
 
 I. Prompt:
 
